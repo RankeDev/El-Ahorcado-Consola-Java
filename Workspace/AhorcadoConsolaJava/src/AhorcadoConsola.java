@@ -1,8 +1,7 @@
-package Workspace.AhorcadoConsolaJava;
 import java.util.Scanner;
 
 public class AhorcadoConsola {
-    public static void main(String[] args) {
+    public static void main(String[] args) throws Exception {
         Scanner sc = new Scanner(System.in);
         System.out.println("Buenos días");
 
